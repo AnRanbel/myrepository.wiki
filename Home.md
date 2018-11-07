@@ -23,3 +23,10 @@
 * dimens.xml 尺寸定义
 * strings.xml 字符串定义
 * styles.xml 应用theme定义
+## 结果展示
+![](https://github.com/AnRanbel/myrepository/blob/master/CurtainController/image/1.jpg)
+![](https://github.com/AnRanbel/myrepository/blob/master/CurtainController/image/2.jpg)
+![](https://github.com/AnRanbel/myrepository/blob/master/CurtainController/image/3.jpg)
+![](https://github.com/AnRanbel/myrepository/blob/master/CurtainController/image/4.jpg)
+![](https://github.com/AnRanbel/myrepository/blob/master/CurtainController/image/5.jpg)
+![](https://github.com/AnRanbel/myrepository/blob/master/CurtainController/image/6.jpg)
